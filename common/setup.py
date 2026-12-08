@@ -13,7 +13,7 @@ import urllib.request
 
 REPO_OWNER = "PellizzeriLab"
 REPO_NAME = "EIU_CHM3915_Lab_Notebooks"
-DEFAULT_BRANCH = "main"
+DEFAULT_BRANCH = "notebook-review-shared-tools"
 
 
 class SetupError(Exception):

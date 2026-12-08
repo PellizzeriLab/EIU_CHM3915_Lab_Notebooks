@@ -10,13 +10,13 @@ Notebooks are grouped by topic and do not imply a required course sequence.
 
 | Experiment | Notebook |
 |---|---|
-| Introduction to programming | [Python exercises](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/main/experiments/Intro_to_programming/CHM%203915%20Intro%20to%20Python.ipynb) · [Plotting](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/main/experiments/Intro_to_programming/CHM%203915%20Plotting%20in%20Python.ipynb) |
-| Bomb calorimetry | [Prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/main/experiments/Bomb_Calorimetry/Bomb_Calorimetry_Prelab.ipynb) · [Thermogram analysis](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/main/experiments/Bomb_Calorimetry/Thermogram%20Analysis.ipynb) |
-| NO2 dimerization | [Notebook](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/main/experiments/NO2_Dimerization/NO2_Dimerization.ipynb) |
-| Phase diagram | [Prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/main/experiments/Phase_Diagram/Phase_Diagram_Prelab.ipynb) · [RI predictor](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/main/experiments/Phase_Diagram/RI-Fitting.ipynb) |
-| Phenolphthalein kinetics | [Prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/main/experiments/Phenolphthalein_Kinetics/Phenolphthalien_Prelab.ipynb) |
-| Polymer viscosity | [Prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/main/experiments/Polymer_Viscosity/Polymer_Viscosity_Prelab.ipynb) · [Polymer walks](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/main/experiments/Polymer_Viscosity/Polymer_Viscosity.ipynb) |
-| Speed of sound | [Prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/main/experiments/Speed_of_Sound/Speed_of_Sound_Prelab.ipynb) |
+| Introduction to programming | [Python exercises](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/notebook-review-shared-tools/experiments/Intro_to_programming/CHM%203915%20Intro%20to%20Python.ipynb) · [Plotting](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/notebook-review-shared-tools/experiments/Intro_to_programming/CHM%203915%20Plotting%20in%20Python.ipynb) |
+| Bomb calorimetry | [Prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/notebook-review-shared-tools/experiments/Bomb_Calorimetry/Bomb_Calorimetry_Prelab.ipynb) · [Thermogram analysis](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/notebook-review-shared-tools/experiments/Bomb_Calorimetry/Thermogram%20Analysis.ipynb) |
+| NO2 dimerization | [Notebook](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/notebook-review-shared-tools/experiments/NO2_Dimerization/NO2_Dimerization.ipynb) |
+| Phase diagram | [Prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/notebook-review-shared-tools/experiments/Phase_Diagram/Phase_Diagram_Prelab.ipynb) · [RI predictor](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/notebook-review-shared-tools/experiments/Phase_Diagram/RI-Fitting.ipynb) |
+| Phenolphthalein kinetics | [Prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/notebook-review-shared-tools/experiments/Phenolphthalein_Kinetics/Phenolphthalien_Prelab.ipynb) |
+| Polymer viscosity | [Prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/notebook-review-shared-tools/experiments/Polymer_Viscosity/Polymer_Viscosity_Prelab.ipynb) · [Polymer walks](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/notebook-review-shared-tools/experiments/Polymer_Viscosity/Polymer_Viscosity.ipynb) |
+| Speed of sound | [Prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/notebook-review-shared-tools/experiments/Speed_of_Sound/Speed_of_Sound_Prelab.ipynb) |
 
 The thermogram analysis requires
 your own measurement CSV; the notebook prompts you to upload it. Some notebooks
@@ -61,7 +61,8 @@ need a fresh copy. Restart the runtime after changing a previously imported
 script or switching branches. For
 testing a published branch, set the `CHM3915_BRANCH` environment variable
 before running the setup cell; both the setup utility and assets use that
-branch. Existing notebook illustrations use published `main` URLs.
+branch. These Colab links and setup cells use
+`notebook-review-shared-tools` while the branch is under review.
 
 The existing `environment.yml` is retained for local/Binder testing during the
 transition. The Colab workflow does not use it.
