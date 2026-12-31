@@ -1,6 +1,0 @@
-Data/amine_bp.csv
-Data/blue1.csv
-Data/gc_trace.csv
-Data/kinetics.csv
-Data/Thermocouple_Data_Demo.xlsx
-Data/Thermocouple_Data_Exersise.xlsx
