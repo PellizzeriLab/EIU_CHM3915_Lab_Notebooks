@@ -20,11 +20,11 @@ The links below target the case-sensitive `Development` branch. They will work *
 
 | Week | Experiment | Prelab | Laboratory |
 |---|---|---|---|
-| 1 | Rydberg: atomic emission and Python fundamentals | [Week 1 prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Rydberg/W01_Prelab_Atomic_Emission_Colab_STUDENT.ipynb) | [Week 1 lab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Rydberg/W01_Lab_Atomic_Spectroscopy_STUDENT.ipynb) |
-| 2 | Rydberg: PySCF introduction and hydrogen analysis | [Week 2 PySCF prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Rydberg/W02_Prelab_PySCF_Water_STUDENT.ipynb) | [Week 2 lab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Rydberg/W02_Lab_Rydberg_Hydrogen_STUDENT.ipynb) |
-| 3 | Speed of sound: data organization and validation | [Week 3 prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W03_Prelab_Speed_of_Sound_STUDENT.ipynb) | [Week 3 lab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W03_Lab_Speed_of_Sound_Data_STUDENT.ipynb) |
-| 4 | Speed of sound: statistics and uncertainty | [Week 4 prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W04_Prelab_Statistics_Uncertainty_STUDENT.ipynb) | [Week 4 lab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W04_Lab_Statistics_Uncertainty_STUDENT.ipynb) |
-| 5 | Speed of sound: regression and thermodynamics | [Week 5 prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W05_Prelab_Regression_Thermodynamics_STUDENT.ipynb) | [Week 5 lab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W05_Lab_Regression_Thermodynamics_STUDENT.ipynb) |
+| 1 | Rydberg: atomic emission and Python fundamentals | [Week 1 prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Rydberg/W01_Prelab_Atomic_Emission_Colab.ipynb) | [Week 1 lab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Rydberg/W01_Lab_Atomic_Spectroscopy.ipynb) |
+| 2 | Rydberg: PySCF introduction and hydrogen analysis | [Week 2 PySCF prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Rydberg/W02_Prelab_PySCF_Water.ipynb) | [Week 2 lab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Rydberg/W02_Lab_Rydberg_Hydrogen.ipynb) |
+| 3 | Speed of sound: data organization and validation | [Week 3 prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W03_Prelab_Speed_of_Sound.ipynb) | [Week 3 lab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W03_Lab_Speed_of_Sound_Data.ipynb) |
+| 4 | Speed of sound: statistics and uncertainty | [Week 4 prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W04_Prelab_Statistics_Uncertainty.ipynb) | [Week 4 lab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W04_Lab_Statistics_Uncertainty.ipynb) |
+| 5 | Speed of sound: regression and thermodynamics | [Week 5 prelab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W05_Prelab_Regression_Thermodynamics.ipynb) | [Week 5 lab](https://colab.research.google.com/github/PellizzeriLab/EIU_CHM3915_Lab_Notebooks/blob/Development/experiments/Speed_of_Sound/W05_Lab_Regression_Thermodynamics.ipynb) |
 
 ### Experiment folders
 
@@ -66,16 +66,16 @@ experiments/
         files.txt
         requirements.txt
         optional_requirements.txt
-        W01_..._STUDENT.ipynb
-        W02_..._STUDENT.ipynb
+        W01_....ipynb
+        W02_....ipynb
     Speed_of_Sound/
         README.md
         files.txt
         requirements.txt
         optional_requirements.txt
-        W03_..._STUDENT.ipynb
-        W04_..._STUDENT.ipynb
-        W05_..._STUDENT.ipynb
+        W03_....ipynb
+        W04_....ipynb
+        W05_....ipynb
 ```
 
 Folder names and `LAB_NAME` values are **case-sensitive**. The Rydberg notebooks use `LAB_NAME = "Rydberg"`; the Speed of Sound notebooks use `LAB_NAME = "Speed_of_Sound"`.
@@ -83,7 +83,7 @@ Folder names and `LAB_NAME` values are **case-sensitive**. The Rydberg notebooks
 ## For maintainers: adding or updating an experiment
 
 1. Create `experiments/Experiment_Name/` and use the same identifier in the notebook's `LAB_NAME` setup variable.
-2. Add student notebooks using `W##_Prelab_Topic_STUDENT.ipynb` and `W##_Lab_Topic_STUDENT.ipynb`.
+2. Add student notebooks using `W##_Prelab_Topic.ipynb` and `W##_Lab_Topic.ipynb`.
 3. Provide an experiment `README.md`, `files.txt`, `requirements.txt`, and `optional_requirements.txt`. List one required pip distribution per line in `requirements.txt`; optional packages go in `optional_requirements.txt`. List supporting assets relative to the experiment directory in `files.txt`, or leave a comment if none are needed.
 4. Add shared scripts to `common/` and include their relative paths in `common/files.txt` when the setup should download them.
 5. Test in a **fresh Colab runtime** from `Development`, including dependencies, file imports, rerunning setup, and actual data loading. Existing downloaded files may be retained; restart the runtime when changing imported scripts or switching branches.
