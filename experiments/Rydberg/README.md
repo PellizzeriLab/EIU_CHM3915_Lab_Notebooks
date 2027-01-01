@@ -31,7 +31,7 @@ By the end of the experiment, students should be able to:
 
 ## Student notebooks
 
-Open the appropriate notebook individually in Google Colab and save an editable copy to your own Drive before working. Notebook files are expected to be located alongside this README in `experiments/rydberg/`.
+Open the appropriate notebook individually in Google Colab and save an editable copy to your own Drive before working. Notebook files are expected to be located alongside this README in `experiments/Rydberg/`.
 
 1. [Week 1 prelab: Atomic emission and Colab](W01_Prelab_Atomic_Emission_Colab_STUDENT.ipynb)
 2. [Week 1 lab: Atomic spectroscopy](W01_Lab_Atomic_Spectroscopy_STUDENT.ipynb)
@@ -123,6 +123,6 @@ Notebook grades are separate from the formal Rydberg report. The planned first r
 
 Repository: `PellizzeriLab/EIU_CHM3915_Lab_Notebooks`  
 Development branch: `notebook-review-shared-tools`  
-Experiment directory: `experiments/rydberg/`
+Experiment directory: `experiments/Rydberg/`
 
 This README describes the intended student workflow. Before release, verify the notebook links, `setup.py` integration, instrument CSV schema, and execution of the PySCF cells in a fresh Google Colab session.

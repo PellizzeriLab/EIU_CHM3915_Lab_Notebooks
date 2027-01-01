@@ -1,3 +1,5 @@
+# Core dependencies for CHM 3915 Rydberg notebooks (Weeks 1 and 2).
+# Install only when absent; setup.py manages these imports.
 numpy
 pandas
 matplotlib

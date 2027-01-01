@@ -1,1 +1,3 @@
-# No optional packages.
+# No optional packages installed automatically for the Rydberg experiment.
+# Week 2 PySCF prelab explicitly installs pyscf in its own Colab setup cell.
+# Keeping it out of this manifest avoids installing PySCF during Week 1.

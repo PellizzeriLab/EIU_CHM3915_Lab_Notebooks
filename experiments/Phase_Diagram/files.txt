@@ -1,2 +1,0 @@
-Data/RI-Fitting-Data.xlsx
-Prelab_Q3_new.png

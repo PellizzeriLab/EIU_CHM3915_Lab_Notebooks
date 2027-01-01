@@ -1,1 +1,8 @@
-# No supporting files.
+# Rydberg experiment: no additional files downloaded by setup.py.
+# Students supply authentic hydrogen and sodium spectral CSV exports.
+# Do not place student measurements, instructor solutions, or answer keys here.
+# Student notebooks are opened individually in Colab, not downloaded by this manifest.
+# W01_Prelab_Atomic_Emission_Colab_STUDENT.ipynb
+# W01_Lab_Atomic_Spectroscopy_STUDENT.ipynb
+# W02_Prelab_PySCF_Water_STUDENT.ipynb
+# W02_Lab_Rydberg_Hydrogen_STUDENT.ipynb
